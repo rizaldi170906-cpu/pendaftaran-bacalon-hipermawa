@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef3fb;
+  color: #1e293b;
+  padding: 24px;
+}
+
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  border-top: 6px solid #1d4ed8;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.badge {
+  display: inline-block;
+  background-color: #dbeafe;
+  color: #1e40af;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 22px;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #475569;
+  margin-bottom: 18px;
+}
+
+/* Kotak Notifikasi Error */
+.notif-error {
+  display: none;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-left: 5px solid #dc2626;
+  color: #991b1b;
+  padding: 12px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.notif-error.aktif {
+  display: block;
+  animation: muncul 0.2s ease-out;
+}
+
+.notif-judul {
+  display: block;
+  margin-bottom: 4px;
+  color: #7f1d1d;
+}
+
+#pesanError {
+  white-space: pre-line;
+  line-height: 1.5;
+}
+
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: #1d4ed8;
+}
+
+/* Penanda field yang tidak valid */
+input.tidak-valid {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: normal;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #334155;
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: #1d4ed8;
+}
+
+.checkbox-label.tidak-valid {
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 11px 14px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+button[type="submit"]:hover {
+  background-color: #1e40af;
+}
+
+button[type="reset"] {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+button[type="reset"]:hover {
+  background-color: #cbd5e1;
+}
+
+.summary-box {
+  margin-top: 16px;
+  padding: 13px 14px;
+  border-radius: 8px;
+  background-color: #ecfdf5;
+  border-left: 5px solid #059669;
+  color: #065f46;
+  font-size: 14px;
+  line-height: 1.5;
+  display: none;
+}
+
+.summary-box.aktif {
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
